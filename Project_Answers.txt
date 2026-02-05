@@ -1,0 +1,85 @@
+			      EE 109  - Fall 2025
+				  Speed Trap
+
+
+Checkpoint 1:
+
+1.  Splash screen with your name shown at start.
+
+2.  Sensors start and stop timing.
+
+3.  If a measurement is started but not completed after 4 sec, the measurement
+    is terminated and a message shown on the LCD.
+
+4.  Elapsed time and speed displayed properly.  The elapsed time is shown to 1
+    ms precision and the calculation of the speed based on the time delay
+    between the sensors is correct and is shown to a precision of 0.1 cm/sec.
+
+5.  The LED timing indicator operates properly, going on at the start of a
+    timing event and off when it is complete.
+
+Checkpoint 2:
+
+1.  Buttons select which speed limit to change, indicated on LCD.
+
+2.  Rotary encoder can adjust speed limits between 1 and 99 cm/sec.
+
+3.  Speed limits stored in EEPROM and retrieved when restarted.
+
+4.  RGB LED shows if speed below, above or within limits.
+
+5.  Buzzer sounds warning if 3 consecutive speeds out of range.
+
+3.  Servo motor adjusts the indicator to point at correct speed.
+
+
+Review Question 1 (Cost Analysis):
+
+Assume we are building 1000 units of this system.  Use the provided part
+numbers (see the webpage) and the digikey.com or jameco.com website to find the
+total **cost per unit** (again assume we build a quantity of 1000 units) for
+these speed traps.  Itemize the part costs (list each part and its unit cost
+when bought in units of 1000) and then show the final cost per unit below.
+Note: You only need to price the components used in the project (not all the
+components in your lab kit.  Also, you do not need to account for the cost of
+the circuit board or wires. In a real environment we would manufacture a PCB
+(Printed Circuit Board). As an optional task, you can search online for PCB
+manufacturers and what the costs and options are in creating a PCB.
+
+answer: for each unit we use:3 LED,1 LCD,2 buttons,1 rotary encoder,a RGB LED,2 Phototransistor
+,1 buzzer, 1 servo motor, 1 arduino Uno,8 resistor.
+then we times 1000 for each amount:3000 LED 1000 LCD 2000 buttons 1000 rotary encoder
+1000 RGB LED 2000 phototransistor 1000 buzzer 1000 servo motor 1000 arduino uno 8000 resistor
+then we find the price for their corresponding price:(416+117)LED+(9900)LCD+(3900)buttons
++(650+2240)rotary encoder+(9000)RGB+(572)phototransistor+(416)buzzer
++(4760)servo motor+(23600)arduino+(90)resistor=55661
+55661/1000=55.7 dollar
+Review Question 2 (Health/Safety/Reliability)
+
+Assume this system was to be sold to consumers for use at their home.
+
+Considering reliability, health, and safety...
+
+ - What scenarios might you suggest testing (considering both HW and SW) 
+    before releasing the product for use? 
+
+the temperature of the LED in case it becomes overheating
+debounce situation to detect in case false measurement when using at home 
+the noise causing by the buzzer and servo motor maybe too big, maybe try to test the noise level 
+causing by a unit
+
+
+ - How might you make your design more reliable? By reliability we don't just
+   mean keeping it running correctly (though you should consider that), but
+   also how you can detect that a connected component has failed to gracefully
+   handle such situations.  You can consider both HW and SW points of failure,
+   issues related to the operational environment, etc. and how to mitigate
+   those cases.
+we can put failure message on the LCD for each component of the unit if something happen 
+making wiring more clean so that random touch or collision may not impact the normal operational
+
+
+
+
+
+
